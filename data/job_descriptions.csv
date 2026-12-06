@@ -1,0 +1,8 @@
+job_title,skills,qualification,experience,description
+Python Developer,"Python, SQL, Django, Git","B.Tech in Computer Engineering",Fresher,"Develop Python applications, write reusable code, work with databases and APIs, test features, and debug issues."
+Java Developer,"Java, OOP, SQL, Git","B.Tech in Computer Engineering",Fresher,"Develop Java applications using object-oriented programming, test components, fix defects, and collaborate with developers."
+Data Analyst,"Excel, SQL, Power BI, Python","Degree in Computer Engineering, IT, Statistics, or related field",Fresher,"Clean and analyze datasets, identify trends, create reports and dashboards, and communicate insights."
+UI/UX Designer,"Figma, wireframing, prototyping, user research","Degree or diploma in Design or related field",Fresher,"Create wireframes and prototypes, study user needs, improve usability, and collaborate with developers."
+Database Administrator,"SQL, MySQL, backup and recovery, database security","Degree or diploma in IT or Computer Engineering",Fresher,"Maintain database availability and security, support backups, troubleshoot issues, and improve query performance."
+Web Developer,"HTML, CSS, JavaScript, React","Degree or diploma in Computer Engineering or related field",Fresher,"Build responsive websites, implement interface features, test across browsers, and collaborate with designers."
+Machine Learning Engineer,"Python, statistics, pandas, model evaluation","Degree in Computer Engineering, Data Science, or related field",Fresher,"Prepare datasets, train and evaluate models, document experiments, and help integrate machine learning solutions."

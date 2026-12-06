@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>CareerCraft AI | Job Description Generator</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<header><div class="logo">JD</div><div><strong>CareerCraft AI</strong><small>AI-Based Job Description Generator</small></div><span class="ready">● Ready</span></header>
+<main><section class="hero"><span class="eyebrow">PLACEMENT RECRUITMENT TOOL</span><h1>Create a clear job description in seconds.</h1><p>Generate a structured, editable draft with role-specific responsibilities, skills, qualifications, and experience.</p></section>
+<div class="workspace"><form id="jobForm" class="panel"><div class="heading"><div><h2>Job details</h2><p>Complete the fields below.</p></div><span class="tag">INPUT</span></div>
+<label for="jobTitle">Job title *</label><input id="jobTitle" required value="Python Developer" maxlength="120" placeholder="e.g. Data Analyst">
+<label for="skills">Required skills *</label><textarea id="skills" rows="3" required maxlength="300">Python, SQL, Django, Git</textarea><small class="hint">Separate skills with commas.</small>
+<label for="qualification">Qualification *</label><input id="qualification" required value="B.Tech in Computer Engineering" maxlength="200">
+<div class="columns"><div><label for="experience">Experience</label><select id="experience"><option>Fresher</option><option>1-2 years</option><option>3-5 years</option><option>5+ years</option></select></div><div><label for="location">Location</label><input id="location" value="Pune" maxlength="120"></div></div>
+<label for="company">Company name (optional)</label><input id="company" placeholder="Example Technologies" maxlength="150">
+<button id="generateBtn" type="submit">✦ Generate job description <span>→</span></button><p class="footnote">Academic prototype · Review before publishing.</p></form>
+<section class="panel output"><div class="heading"><div><h2>Generated description</h2><p id="subtitle">Your draft will appear here.</p></div><span class="tag">OUTPUT</span></div>
+<div id="empty" class="empty"><div class="doc">▤</div><h3>Your job description starts here</h3><p>Fill in the details and select Generate to create an editable draft.</p></div>
+<div id="result" class="hidden"><div class="actions"><span class="pill">✓ Draft generated</span><button id="copy" type="button" class="secondary">Copy text</button><button id="download" type="button" class="secondary">Download .txt</button></div><textarea id="resultText" aria-label="Generated job description"></textarea><small class="hint">You can edit the draft before copying or downloading it.</small></div><div id="error" class="error hidden"></div></section></div>
+<footer>CareerCraft AI · LSTM + structured-template academic project</footer></main><script src="/app.js"></script></body></html>
